@@ -1,3 +1,0 @@
-Python is a simple language.
-I am learning file handling in 2026.
-Practice makes a programmer better!
